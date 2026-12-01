@@ -2,7 +2,7 @@
 // Entrega 1: el seed.json (carpeta public) + localStorage del navegador.
 // Entrega 2: estas funciones pasarán a llamar a la API REST en Express; los componentes no cambian.
 
-const URL_SEED = "/data/seed.json";
+const URL_SEED = `${import.meta.env.BASE_URL}data/seed.json`;
 const CLAVE_ALMACENAMIENTO = "campus-pide:datos";
 
 // Devuelve los datos guardados en este navegador o, si no hay, descarga el seed con fetch.
